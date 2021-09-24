@@ -43,6 +43,7 @@ node -e "console.log('Running Node.js ' + process.version)"
 ![](https://cdn.discordapp.com/attachments/689410844382986311/890632714426941450/unknown.png)
 
 * แล้วก็ขั้นตอนที่สามทำการลง MongoDB
+
 cd /etc/yum.repos.d/
 
 sudo touch mongodb-org-5.0.repo
