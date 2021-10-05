@@ -64,6 +64,8 @@ enabled=1
 
 gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc
 
+แล้ว Ctrl + X ตามด้วย Y และ Esc
+
 ![](https://cdn.discordapp.com/attachments/689410844382986311/890633550083272824/unknown.png)
 
 แล้วก็กลับไปที่หน้า ec2 ด้วยคำสั่ง cd /home/ec2-user/ เพื่อทำการ install MongoDB ด้วยคำสั่ง
