@@ -7,15 +7,15 @@
 
 ต่อมาก็ทำการ update ด้วยคำสั่งใน command prompt
 
-sudo yum -y update
+* sudo yum -y update
 
 แล้วก็ install git ด้วยคำสั่ง
 
-sudo yum install git -y
+* sudo yum install git -y
 
 แล้วทำการอัปเดตระบบและติดตั้งตัว nodejs และ npm ด้วยคำสั่ง
 
-sudo yum -y --enablerepo=epel install nodejs npm
+* sudo yum -y --enablerepo=epel install nodejs npm
 
 แล้วทำการ clone โปรเจกต์ของกลุ่มมาลงบน ec2
 
