@@ -53,10 +53,15 @@ sudo nano mongodb-org-5.0.repo
 แล้วก็ใช้ script 
 
 [mongodb-org-5.0]
+
 name=MongoDB Repository
+
 baseurl=https://repo.mongodb.org/yum/amazon/2/mongodb-org/5.0/x86_64/
+
 gpgcheck=1
+
 enabled=1
+
 gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc
 
 ![](https://cdn.discordapp.com/attachments/689410844382986311/890633550083272824/unknown.png)
