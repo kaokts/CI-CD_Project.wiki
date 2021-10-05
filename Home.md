@@ -78,7 +78,7 @@ sudo systemctl start mongod
 
 * ขั้นตอนต่อมาคือกลับไปที่ไฟล์ project เพื่อลง npm install และ รันตัว seed
 
-cd projectcd360/
+cd project360/
 
 npm install
 
