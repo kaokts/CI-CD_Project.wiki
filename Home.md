@@ -72,9 +72,9 @@ gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc
 
 sudo yum install -y mongodb-org
 
-แล้วทำการ start MongoDB ด้วยคำสั่ง start mongo 
+แล้วทำการ start MongoDB ด้วยคำสั่ง 
 
-sudo systemctl start mongod
+* sudo systemctl start mongod
 
 * ขั้นตอนต่อมาคือกลับไปที่ไฟล์ project เพื่อลง npm install และ รันตัว seed
 
